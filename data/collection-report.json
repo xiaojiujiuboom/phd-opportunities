@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-11-29T07:40:45Z",
+  "attempted_at": "2026-11-29T20:41:12Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 15,
-      "seconds": 1.9,
+      "seconds": 2.3,
       "details": {},
       "warnings": []
     },
@@ -29,7 +29,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 7,
-      "seconds": 4.3,
+      "seconds": 6.2,
       "details": {},
       "warnings": []
     },
@@ -38,10 +38,10 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 18.4,
+      "seconds": 18.2,
       "details": {
-        "attempted": 3,
-        "with_description": 3,
+        "attempted": 1,
+        "with_description": 1,
         "unavailable": 0
       },
       "warnings": [
@@ -53,7 +53,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 13,
-      "seconds": 7.2,
+      "seconds": 11.3,
       "details": {
         "attempted": 11,
         "with_description": 11,
@@ -79,7 +79,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 2.7,
+      "seconds": 3.7,
       "details": {
         "attempted": 0,
         "with_description": 0,
@@ -92,7 +92,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 46,
-      "seconds": 35.4,
+      "seconds": 41.1,
       "details": {},
       "warnings": []
     },
@@ -101,7 +101,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 92,
-      "seconds": 40.5,
+      "seconds": 49.7,
       "details": {},
       "warnings": []
     },
@@ -110,7 +110,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 43,
-      "seconds": 27.4,
+      "seconds": 29.3,
       "details": {},
       "warnings": []
     },
@@ -118,8 +118,8 @@
       "source": "academictransfer",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 118,
-      "seconds": 65.3,
+      "raw_count": 119,
+      "seconds": 74.7,
       "details": {},
       "warnings": []
     }

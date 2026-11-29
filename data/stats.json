@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-29T07:40:45Z",
-  "data_updated_at": "2026-11-29T07:40:45Z",
+  "updated_at": "2026-11-29T20:41:12Z",
+  "data_updated_at": "2026-11-29T20:41:12Z",
   "operation": "collection",
-  "total": 332,
+  "total": 331,
   "by_source": {
-    "academictransfer": 117,
+    "academictransfer": 118,
     "jobbnorge": 92,
     "ethz": 43,
     "varbi-lu": 25,
@@ -13,50 +13,19 @@
     "academics": 11,
     "umu": 6,
     "varbi-kth": 5,
-    "euraxess": 3,
+    "euraxess": 1,
     "varbi-miun": 1
   },
   "by_country": {
-    "NL": 120,
+    "NL": 118,
     "NO": 92,
     "SE": 66,
     "CH": 43,
     "DE": 10,
-    "AT": 1
+    "AT": 1,
+    "BE": 1
   },
   "history": [
-    {
-      "ts": "2026-11-01T22:14:02Z",
-      "total": 550,
-      "by_source": {
-        "jobsac_uk": 194,
-        "academictransfer": 120,
-        "jobbnorge": 106,
-        "ethz": 44,
-        "academics": 18,
-        "varbi-su": 17,
-        "euraxess": 11,
-        "varbi-uu": 10,
-        "varbi-lu": 9,
-        "liu": 8,
-        "aalto": 5,
-        "umu": 5,
-        "varbi-kau": 1,
-        "varbi-kth": 1,
-        "varbi-miun": 1
-      },
-      "by_country": {
-        "GB": 194,
-        "NL": 122,
-        "NO": 106,
-        "SE": 53,
-        "CH": 47,
-        "DE": 18,
-        "FI": 5,
-        "FR": 4,
-        "AT": 1
-      }
-    },
     {
       "ts": "2026-11-02T06:27:09Z",
       "total": 526,
@@ -1720,6 +1689,32 @@
         "CH": 43,
         "DE": 10,
         "AT": 1
+      }
+    },
+    {
+      "ts": "2026-11-29T20:41:12Z",
+      "total": 331,
+      "by_source": {
+        "academictransfer": 118,
+        "jobbnorge": 92,
+        "ethz": 43,
+        "varbi-lu": 25,
+        "liu": 15,
+        "varbi-uu": 14,
+        "academics": 11,
+        "umu": 6,
+        "varbi-kth": 5,
+        "euraxess": 1,
+        "varbi-miun": 1
+      },
+      "by_country": {
+        "NL": 118,
+        "NO": 92,
+        "SE": 66,
+        "CH": 43,
+        "DE": 10,
+        "AT": 1,
+        "BE": 1
       }
     }
   ],
