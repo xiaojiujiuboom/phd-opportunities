@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-11-30T08:39:50Z",
+  "attempted_at": "2026-12-01T02:35:18Z",
   "sources": [
     {
-      "source": "liu",
+      "source": "umu",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 15,
-      "seconds": 2.2,
+      "raw_count": 6,
+      "seconds": 4.1,
       "details": {},
       "warnings": []
     },
@@ -15,7 +15,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 1.0,
+      "seconds": 1.7,
       "details": {},
       "warnings": []
     },
@@ -25,11 +25,11 @@
       "error": "429 Client Error: Too Many Requests for url: https://aalto.wd3.myworkdayjobs.com/wday/cxs/aalto/aalto/jobs"
     },
     {
-      "source": "umu",
+      "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 7,
-      "seconds": 6.3,
+      "raw_count": 12,
+      "seconds": 21.2,
       "details": {},
       "warnings": []
     },
@@ -38,7 +38,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 19.7,
+      "seconds": 17.8,
       "details": {
         "attempted": 0,
         "with_description": 0,
@@ -52,37 +52,11 @@
       "source": "academics",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 13,
-      "seconds": 9.0,
+      "raw_count": 10,
+      "seconds": 6.1,
       "details": {
-        "attempted": 11,
-        "with_description": 11,
-        "unavailable": 0
-      },
-      "warnings": []
-    },
-    {
-      "source": "jobsac_uk",
-      "mode": "list_and_details",
-      "result": "empty_or_adapter_error",
-      "raw_count": 0,
-      "seconds": 0.4,
-      "details": {
-        "attempted": 0,
-        "with_description": 0,
-        "unavailable": 0
-      },
-      "warnings": []
-    },
-    {
-      "source": "phdgermany",
-      "mode": "list_and_details",
-      "result": "empty_or_adapter_error",
-      "raw_count": 0,
-      "seconds": 3.6,
-      "details": {
-        "attempted": 0,
-        "with_description": 0,
+        "attempted": 8,
+        "with_description": 8,
         "unavailable": 0
       },
       "warnings": []
@@ -91,8 +65,8 @@
       "source": "varbi",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 47,
-      "seconds": 42.4,
+      "raw_count": 52,
+      "seconds": 47.4,
       "details": {},
       "warnings": []
     },
@@ -100,18 +74,22 @@
       "source": "jobbnorge",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 92,
-      "seconds": 51.4,
+      "raw_count": 93,
+      "seconds": 48.3,
       "details": {},
       "warnings": []
     },
     {
-      "source": "ethz",
+      "source": "phdgermany",
       "mode": "list_and_details",
-      "result": "records_returned",
-      "raw_count": 43,
-      "seconds": 28.7,
-      "details": {},
+      "result": "empty_or_adapter_error",
+      "raw_count": 0,
+      "seconds": 4.6,
+      "details": {
+        "attempted": 0,
+        "with_description": 0,
+        "unavailable": 0
+      },
       "warnings": []
     },
     {
@@ -119,8 +97,30 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 119,
-      "seconds": 70.9,
+      "seconds": 73.6,
       "details": {},
+      "warnings": []
+    },
+    {
+      "source": "ethz",
+      "mode": "list_and_details",
+      "result": "records_returned",
+      "raw_count": 45,
+      "seconds": 32.1,
+      "details": {},
+      "warnings": []
+    },
+    {
+      "source": "jobsac_uk",
+      "mode": "list_and_details",
+      "result": "records_returned",
+      "raw_count": 200,
+      "seconds": 229.0,
+      "details": {
+        "attempted": 171,
+        "with_description": 170,
+        "unavailable": 1
+      },
       "warnings": []
     }
   ]
