@@ -1,61 +1,32 @@
 {
-  "updated_at": "2026-12-01T02:35:19Z",
-  "data_updated_at": "2026-12-01T02:35:18Z",
+  "updated_at": "2026-12-02T03:01:16Z",
+  "data_updated_at": "2026-12-02T03:01:16Z",
   "operation": "collection",
-  "total": 502,
+  "total": 495,
   "by_source": {
-    "jobsac_uk": 171,
+    "jobsac_uk": 170,
     "academictransfer": 118,
-    "jobbnorge": 93,
-    "ethz": 45,
-    "varbi-lu": 29,
+    "jobbnorge": 84,
+    "ethz": 46,
+    "varbi-lu": 31,
     "varbi-uu": 14,
     "liu": 12,
     "academics": 7,
-    "umu": 5,
     "varbi-kth": 5,
+    "umu": 4,
     "varbi-su": 2,
+    "euraxess": 1,
     "varbi-miun": 1
   },
   "by_country": {
-    "GB": 171,
+    "GB": 170,
     "NL": 118,
-    "NO": 93,
-    "SE": 68,
-    "CH": 45,
-    "DE": 7
+    "NO": 84,
+    "SE": 69,
+    "CH": 46,
+    "DE": 8
   },
   "history": [
-    {
-      "ts": "2026-11-03T01:08:48Z",
-      "total": 536,
-      "by_source": {
-        "jobsac_uk": 195,
-        "academictransfer": 120,
-        "jobbnorge": 106,
-        "ethz": 44,
-        "academics": 17,
-        "varbi-su": 16,
-        "varbi-lu": 9,
-        "varbi-uu": 9,
-        "liu": 7,
-        "aalto": 5,
-        "umu": 5,
-        "euraxess": 2,
-        "varbi-miun": 1
-      },
-      "by_country": {
-        "GB": 195,
-        "NL": 120,
-        "NO": 106,
-        "SE": 47,
-        "CH": 44,
-        "DE": 17,
-        "FI": 5,
-        "AT": 1,
-        "ES": 1
-      }
-    },
     {
       "ts": "2026-11-03T14:31:13Z",
       "total": 546,
@@ -1708,6 +1679,33 @@
         "SE": 68,
         "CH": 45,
         "DE": 7
+      }
+    },
+    {
+      "ts": "2026-12-02T03:01:16Z",
+      "total": 495,
+      "by_source": {
+        "jobsac_uk": 170,
+        "academictransfer": 118,
+        "jobbnorge": 84,
+        "ethz": 46,
+        "varbi-lu": 31,
+        "varbi-uu": 14,
+        "liu": 12,
+        "academics": 7,
+        "varbi-kth": 5,
+        "umu": 4,
+        "varbi-su": 2,
+        "euraxess": 1,
+        "varbi-miun": 1
+      },
+      "by_country": {
+        "GB": 170,
+        "NL": 118,
+        "NO": 84,
+        "SE": 69,
+        "CH": 46,
+        "DE": 8
       }
     }
   ],
