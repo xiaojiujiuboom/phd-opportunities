@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-12-02T03:01:16Z",
+  "attempted_at": "2026-12-03T07:49:01Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 12,
-      "seconds": 1.5,
+      "seconds": 1.8,
       "details": {},
       "warnings": []
     },
@@ -15,7 +15,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 0.9,
+      "seconds": 0.8,
       "details": {},
       "warnings": []
     },
@@ -28,8 +28,8 @@
       "source": "umu",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 5,
-      "seconds": 3.7,
+      "raw_count": 6,
+      "seconds": 4.1,
       "details": {},
       "warnings": []
     },
@@ -38,10 +38,10 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 17.7,
+      "seconds": 20.2,
       "details": {
-        "attempted": 1,
-        "with_description": 1,
+        "attempted": 2,
+        "with_description": 2,
         "unavailable": 0
       },
       "warnings": [
@@ -52,11 +52,11 @@
       "source": "academics",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 9,
-      "seconds": 5.0,
+      "raw_count": 8,
+      "seconds": 4.0,
       "details": {
-        "attempted": 7,
-        "with_description": 7,
+        "attempted": 6,
+        "with_description": 6,
         "unavailable": 0
       },
       "warnings": []
@@ -65,17 +65,8 @@
       "source": "jobbnorge",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 84,
-      "seconds": 42.3,
-      "details": {},
-      "warnings": []
-    },
-    {
-      "source": "varbi",
-      "mode": "list_and_details",
-      "result": "records_returned",
-      "raw_count": 54,
-      "seconds": 43.1,
+      "raw_count": 94,
+      "seconds": 45.8,
       "details": {},
       "warnings": []
     },
@@ -84,7 +75,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 3.8,
+      "seconds": 3.0,
       "details": {
         "attempted": 0,
         "with_description": 0,
@@ -93,11 +84,20 @@
       "warnings": []
     },
     {
+      "source": "varbi",
+      "mode": "list_and_details",
+      "result": "records_returned",
+      "raw_count": 89,
+      "seconds": 69.2,
+      "details": {},
+      "warnings": []
+    },
+    {
       "source": "academictransfer",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 119,
-      "seconds": 68.6,
+      "raw_count": 120,
+      "seconds": 72.5,
       "details": {},
       "warnings": []
     },
@@ -106,7 +106,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 46,
-      "seconds": 30.6,
+      "seconds": 29.5,
       "details": {},
       "warnings": []
     },
@@ -117,8 +117,8 @@
       "raw_count": 200,
       "seconds": 209.3,
       "details": {
-        "attempted": 170,
-        "with_description": 169,
+        "attempted": 169,
+        "with_description": 168,
         "unavailable": 1
       },
       "warnings": []
