@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-12-03T07:49:01Z",
+  "attempted_at": "2026-12-04T08:06:04Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 12,
-      "seconds": 1.8,
+      "seconds": 1.9,
       "details": {},
       "warnings": []
     },
@@ -15,7 +15,16 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 0.8,
+      "seconds": 1.4,
+      "details": {},
+      "warnings": []
+    },
+    {
+      "source": "umu",
+      "mode": "list_and_details",
+      "result": "records_returned",
+      "raw_count": 5,
+      "seconds": 3.7,
       "details": {},
       "warnings": []
     },
@@ -25,23 +34,14 @@
       "error": "429 Client Error: Too Many Requests for url: https://aalto.wd3.myworkdayjobs.com/wday/cxs/aalto/aalto/jobs"
     },
     {
-      "source": "umu",
-      "mode": "list_and_details",
-      "result": "records_returned",
-      "raw_count": 6,
-      "seconds": 4.1,
-      "details": {},
-      "warnings": []
-    },
-    {
       "source": "euraxess",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 20.2,
+      "seconds": 32.4,
       "details": {
-        "attempted": 2,
-        "with_description": 2,
+        "attempted": 5,
+        "with_description": 5,
         "unavailable": 0
       },
       "warnings": [
@@ -52,11 +52,11 @@
       "source": "academics",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 8,
-      "seconds": 4.0,
+      "raw_count": 9,
+      "seconds": 5.8,
       "details": {
-        "attempted": 6,
-        "with_description": 6,
+        "attempted": 7,
+        "with_description": 7,
         "unavailable": 0
       },
       "warnings": []
@@ -65,8 +65,8 @@
       "source": "jobbnorge",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 94,
-      "seconds": 45.8,
+      "raw_count": 99,
+      "seconds": 51.7,
       "details": {},
       "warnings": []
     },
@@ -75,7 +75,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 3.0,
+      "seconds": 4.0,
       "details": {
         "attempted": 0,
         "with_description": 0,
@@ -87,8 +87,8 @@
       "source": "varbi",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 89,
-      "seconds": 69.2,
+      "raw_count": 90,
+      "seconds": 75.7,
       "details": {},
       "warnings": []
     },
@@ -96,8 +96,8 @@
       "source": "academictransfer",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 120,
-      "seconds": 72.5,
+      "raw_count": 119,
+      "seconds": 75.6,
       "details": {},
       "warnings": []
     },
@@ -106,7 +106,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 46,
-      "seconds": 29.5,
+      "seconds": 31.6,
       "details": {},
       "warnings": []
     },
@@ -115,7 +115,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 200,
-      "seconds": 209.3,
+      "seconds": 244.7,
       "details": {
         "attempted": 169,
         "with_description": 168,
