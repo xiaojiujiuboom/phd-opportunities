@@ -1,64 +1,33 @@
 {
-  "updated_at": "2026-12-04T21:02:13Z",
-  "data_updated_at": "2026-12-04T21:02:13Z",
+  "updated_at": "2026-12-05T08:03:25Z",
+  "data_updated_at": "2026-12-05T08:03:25Z",
   "operation": "collection",
-  "total": 551,
+  "total": 550,
   "by_source": {
     "jobsac_uk": 169,
     "academictransfer": 119,
-    "jobbnorge": 101,
+    "jobbnorge": 100,
     "ethz": 47,
-    "varbi-kth": 38,
-    "varbi-lu": 34,
+    "varbi-kth": 37,
+    "varbi-lu": 33,
     "varbi-uu": 16,
     "liu": 12,
     "academics": 7,
     "umu": 4,
     "varbi-su": 3,
+    "euraxess": 2,
     "varbi-miun": 1
   },
   "by_country": {
     "GB": 169,
-    "NL": 119,
-    "SE": 108,
-    "NO": 101,
+    "NL": 120,
+    "SE": 106,
+    "NO": 100,
     "CH": 47,
-    "DE": 7
+    "DE": 7,
+    "AT": 1
   },
   "history": [
-    {
-      "ts": "2026-11-04T19:56:52Z",
-      "total": 594,
-      "by_source": {
-        "jobsac_uk": 193,
-        "academictransfer": 119,
-        "jobbnorge": 108,
-        "euraxess": 65,
-        "ethz": 45,
-        "academics": 19,
-        "varbi-lu": 13,
-        "varbi-uu": 10,
-        "liu": 8,
-        "umu": 6,
-        "aalto": 5,
-        "varbi-su": 2,
-        "varbi-miun": 1
-      },
-      "by_country": {
-        "GB": 193,
-        "NL": 119,
-        "NO": 111,
-        "CH": 45,
-        "SE": 43,
-        "FI": 31,
-        "ES": 21,
-        "DE": 18,
-        "PT": 6,
-        "AT": 3,
-        "FR": 2,
-        "IT": 2
-      }
-    },
     {
       "ts": "2026-11-05T07:03:09Z",
       "total": 545,
@@ -1702,10 +1671,35 @@
         "CH": 47,
         "DE": 7
       }
+    },
+    {
+      "ts": "2026-12-05T08:03:25Z",
+      "total": 550,
+      "by_source": {
+        "jobsac_uk": 169,
+        "academictransfer": 119,
+        "jobbnorge": 100,
+        "ethz": 47,
+        "varbi-kth": 37,
+        "varbi-lu": 33,
+        "varbi-uu": 16,
+        "liu": 12,
+        "academics": 7,
+        "umu": 4,
+        "varbi-su": 3,
+        "euraxess": 2,
+        "varbi-miun": 1
+      },
+      "by_country": {
+        "GB": 169,
+        "NL": 120,
+        "SE": 106,
+        "NO": 100,
+        "CH": 47,
+        "DE": 7,
+        "AT": 1
+      }
     }
   ],
-  "alerts": [
-    "source 'euraxess' returned 0 jobs (was 5 last run)",
-    "source 'euraxess' missing entirely from this run"
-  ]
+  "alerts": []
 }
