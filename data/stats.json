@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T07:49:38Z",
-  "data_updated_at": "2026-12-06T07:49:38Z",
+  "updated_at": "2026-12-06T20:45:12Z",
+  "data_updated_at": "2026-12-06T20:45:11Z",
   "operation": "collection",
-  "total": 549,
+  "total": 553,
   "by_source": {
     "jobsac_uk": 169,
     "academictransfer": 118,
@@ -13,50 +13,20 @@
     "varbi-uu": 16,
     "liu": 12,
     "academics": 7,
+    "euraxess": 6,
     "umu": 4,
     "varbi-su": 3,
-    "euraxess": 2,
     "varbi-miun": 1
   },
   "by_country": {
     "GB": 169,
-    "NL": 120,
-    "SE": 106,
+    "NL": 123,
+    "SE": 107,
     "NO": 100,
     "CH": 47,
     "DE": 7
   },
   "history": [
-    {
-      "ts": "2026-11-06T07:02:38Z",
-      "total": 547,
-      "by_source": {
-        "jobsac_uk": 194,
-        "academictransfer": 120,
-        "jobbnorge": 106,
-        "ethz": 45,
-        "academics": 20,
-        "varbi-lu": 13,
-        "varbi-kth": 12,
-        "varbi-uu": 10,
-        "liu": 8,
-        "euraxess": 6,
-        "aalto": 5,
-        "umu": 5,
-        "varbi-su": 2,
-        "varbi-miun": 1
-      },
-      "by_country": {
-        "GB": 194,
-        "NL": 126,
-        "NO": 106,
-        "SE": 51,
-        "CH": 45,
-        "DE": 17,
-        "FI": 5,
-        "AT": 3
-      }
-    },
     {
       "ts": "2026-11-06T19:35:11Z",
       "total": 551,
@@ -1688,6 +1658,33 @@
         "GB": 169,
         "NL": 120,
         "SE": 106,
+        "NO": 100,
+        "CH": 47,
+        "DE": 7
+      }
+    },
+    {
+      "ts": "2026-12-06T20:45:12Z",
+      "total": 553,
+      "by_source": {
+        "jobsac_uk": 169,
+        "academictransfer": 118,
+        "jobbnorge": 100,
+        "ethz": 47,
+        "varbi-kth": 37,
+        "varbi-lu": 33,
+        "varbi-uu": 16,
+        "liu": 12,
+        "academics": 7,
+        "euraxess": 6,
+        "umu": 4,
+        "varbi-su": 3,
+        "varbi-miun": 1
+      },
+      "by_country": {
+        "GB": 169,
+        "NL": 123,
+        "SE": 107,
         "NO": 100,
         "CH": 47,
         "DE": 7
