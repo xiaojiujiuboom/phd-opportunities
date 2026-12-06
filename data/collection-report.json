@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-12-05T20:43:42Z",
+  "attempted_at": "2026-12-06T07:49:38Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 12,
-      "seconds": 1.8,
+      "seconds": 1.4,
       "details": {},
       "warnings": []
     },
@@ -15,9 +15,14 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 0.9,
+      "seconds": 1.0,
       "details": {},
       "warnings": []
+    },
+    {
+      "source": "aalto",
+      "result": "failed",
+      "error": "429 Client Error: Too Many Requests for url: https://aalto.wd3.myworkdayjobs.com/wday/cxs/aalto/aalto/jobs"
     },
     {
       "source": "umu",
@@ -29,16 +34,11 @@
       "warnings": []
     },
     {
-      "source": "aalto",
-      "result": "failed",
-      "error": "429 Client Error: Too Many Requests for url: https://aalto.wd3.myworkdayjobs.com/wday/cxs/aalto/aalto/jobs"
-    },
-    {
       "source": "euraxess",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 17.9,
+      "seconds": 17.7,
       "details": {
         "attempted": 2,
         "with_description": 2,
@@ -53,7 +53,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 9,
-      "seconds": 5.3,
+      "seconds": 4.6,
       "details": {
         "attempted": 7,
         "with_description": 7,
@@ -66,7 +66,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 100,
-      "seconds": 47.8,
+      "seconds": 44.9,
       "details": {},
       "warnings": []
     },
@@ -75,7 +75,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 3.5,
+      "seconds": 3.1,
       "details": {
         "attempted": 0,
         "with_description": 0,
@@ -88,16 +88,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 90,
-      "seconds": 66.2,
-      "details": {},
-      "warnings": []
-    },
-    {
-      "source": "academictransfer",
-      "mode": "list_and_details",
-      "result": "records_returned",
-      "raw_count": 120,
-      "seconds": 68.4,
+      "seconds": 69.0,
       "details": {},
       "warnings": []
     },
@@ -106,7 +97,16 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 47,
-      "seconds": 30.5,
+      "seconds": 30.1,
+      "details": {},
+      "warnings": []
+    },
+    {
+      "source": "academictransfer",
+      "mode": "list_and_details",
+      "result": "records_returned",
+      "raw_count": 119,
+      "seconds": 75.9,
       "details": {},
       "warnings": []
     },
@@ -115,7 +115,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 200,
-      "seconds": 208.4,
+      "seconds": 198.8,
       "details": {
         "attempted": 169,
         "with_description": 168,
