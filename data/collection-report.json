@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-12-11T15:24:58Z",
+  "attempted_at": "2026-12-12T09:47:17Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 11,
-      "seconds": 1.6,
+      "raw_count": 10,
+      "seconds": 1.5,
       "details": {},
       "warnings": []
     },
@@ -29,25 +29,31 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 6,
-      "seconds": 4.1,
+      "seconds": 4.0,
       "details": {},
       "warnings": []
     },
     {
-      "source": "jobbnorge",
+      "source": "euraxess",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 100,
-      "seconds": 48.3,
-      "details": {},
-      "warnings": []
+      "raw_count": 10,
+      "seconds": 16.8,
+      "details": {
+        "attempted": 0,
+        "with_description": 0,
+        "unavailable": 0
+      },
+      "warnings": [
+        "global: HTTP 429; remaining country requests skipped"
+      ]
     },
     {
       "source": "academics",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 10.4,
+      "seconds": 5.4,
       "details": {
         "attempted": 8,
         "with_description": 8,
@@ -56,11 +62,11 @@
       "warnings": []
     },
     {
-      "source": "academictransfer",
+      "source": "jobbnorge",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 118,
-      "seconds": 67.9,
+      "raw_count": 99,
+      "seconds": 46.5,
       "details": {},
       "warnings": []
     },
@@ -69,7 +75,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 3.1,
+      "seconds": 3.0,
       "details": {
         "attempted": 0,
         "with_description": 0,
@@ -78,11 +84,20 @@
       "warnings": []
     },
     {
+      "source": "academictransfer",
+      "mode": "list_and_details",
+      "result": "records_returned",
+      "raw_count": 120,
+      "seconds": 61.1,
+      "details": {},
+      "warnings": []
+    },
+    {
       "source": "varbi",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 103,
-      "seconds": 78.2,
+      "raw_count": 100,
+      "seconds": 75.2,
       "details": {},
       "warnings": []
     },
@@ -90,33 +105,17 @@
       "source": "ethz",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 48,
-      "seconds": 30.6,
+      "raw_count": 47,
+      "seconds": 30.4,
       "details": {},
       "warnings": []
-    },
-    {
-      "source": "euraxess",
-      "mode": "list_and_details",
-      "result": "records_returned",
-      "raw_count": 406,
-      "seconds": 188.3,
-      "details": {
-        "attempted": 2,
-        "with_description": 1,
-        "unavailable": 1,
-        "stopped_http": 429
-      },
-      "warnings": [
-        "CH: HTTP 429; remaining country requests skipped"
-      ]
     },
     {
       "source": "jobsac_uk",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 200,
-      "seconds": 191.8,
+      "seconds": 191.7,
       "details": {
         "attempted": 161,
         "with_description": 161,
