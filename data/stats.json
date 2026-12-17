@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T21:17:23Z",
-  "data_updated_at": "2026-12-16T21:17:23Z",
+  "updated_at": "2026-12-17T06:08:45Z",
+  "data_updated_at": "2026-12-17T06:08:45Z",
   "operation": "collection",
-  "total": 574,
+  "total": 572,
   "by_source": {
     "jobsac_uk": 157,
     "academictransfer": 119,
@@ -10,10 +10,10 @@
     "ethz": 42,
     "varbi-lu": 40,
     "varbi-kth": 38,
-    "varbi-uu": 26,
+    "varbi-uu": 25,
     "varbi-su": 13,
     "academics": 11,
-    "liu": 10,
+    "liu": 9,
     "umu": 6,
     "euraxess": 2,
     "varbi-kau": 2,
@@ -25,39 +25,9 @@
     "NL": 119,
     "NO": 107,
     "CH": 42,
-    "DE": 12,
-    "FR": 1
+    "DE": 11
   },
   "history": [
-    {
-      "ts": "2026-11-12T20:08:36Z",
-      "total": 544,
-      "by_source": {
-        "jobsac_uk": 196,
-        "academictransfer": 120,
-        "jobbnorge": 105,
-        "ethz": 44,
-        "academics": 16,
-        "varbi-uu": 14,
-        "varbi-kth": 12,
-        "varbi-lu": 11,
-        "liu": 10,
-        "aalto": 6,
-        "umu": 6,
-        "varbi-miun": 2,
-        "varbi-su": 2
-      },
-      "by_country": {
-        "GB": 196,
-        "NL": 120,
-        "NO": 105,
-        "SE": 57,
-        "CH": 44,
-        "DE": 13,
-        "FI": 6,
-        "AT": 3
-      }
-    },
     {
       "ts": "2026-11-13T06:58:48Z",
       "total": 540,
@@ -1680,6 +1650,34 @@
         "CH": 42,
         "DE": 12,
         "FR": 1
+      }
+    },
+    {
+      "ts": "2026-12-17T06:08:45Z",
+      "total": 572,
+      "by_source": {
+        "jobsac_uk": 157,
+        "academictransfer": 119,
+        "jobbnorge": 107,
+        "ethz": 42,
+        "varbi-lu": 40,
+        "varbi-kth": 38,
+        "varbi-uu": 25,
+        "varbi-su": 13,
+        "academics": 11,
+        "liu": 9,
+        "umu": 6,
+        "euraxess": 2,
+        "varbi-kau": 2,
+        "varbi-miun": 1
+      },
+      "by_country": {
+        "GB": 157,
+        "SE": 136,
+        "NL": 119,
+        "NO": 107,
+        "CH": 42,
+        "DE": 11
       }
     }
   ],
