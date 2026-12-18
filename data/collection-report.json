@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-12-17T22:17:32Z",
+  "attempted_at": "2026-12-18T05:38:33Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 9,
-      "seconds": 1.4,
+      "seconds": 1.7,
       "details": {},
       "warnings": []
     },
@@ -15,7 +15,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 1.1,
+      "seconds": 1.0,
       "details": {},
       "warnings": []
     },
@@ -29,7 +29,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 7,
-      "seconds": 4.7,
+      "seconds": 4.8,
       "details": {},
       "warnings": []
     },
@@ -38,7 +38,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 9,
-      "seconds": 18.1,
+      "seconds": 18.2,
       "details": {
         "attempted": 2,
         "with_description": 2,
@@ -53,7 +53,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 13,
-      "seconds": 7.5,
+      "seconds": 8.4,
       "details": {
         "attempted": 11,
         "with_description": 11,
@@ -65,8 +65,8 @@
       "source": "jobbnorge",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 114,
-      "seconds": 55.3,
+      "raw_count": 115,
+      "seconds": 56.5,
       "details": {},
       "warnings": []
     },
@@ -75,7 +75,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 3.5,
+      "seconds": 3.7,
       "details": {
         "attempted": 0,
         "with_description": 0,
@@ -87,8 +87,8 @@
       "source": "academictransfer",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 120,
-      "seconds": 66.6,
+      "raw_count": 119,
+      "seconds": 73.4,
       "details": {},
       "warnings": []
     },
@@ -97,7 +97,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 44,
-      "seconds": 28.9,
+      "seconds": 29.2,
       "details": {},
       "warnings": []
     },
@@ -106,7 +106,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 127,
-      "seconds": 94.4,
+      "seconds": 92.8,
       "details": {},
       "warnings": []
     },
@@ -115,7 +115,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 200,
-      "seconds": 199.8,
+      "seconds": 199.2,
       "details": {
         "attempted": 159,
         "with_description": 157,

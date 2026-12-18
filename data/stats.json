@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17T22:17:32Z",
-  "data_updated_at": "2026-12-17T22:17:32Z",
+  "updated_at": "2026-12-18T05:38:33Z",
+  "data_updated_at": "2026-12-18T05:38:33Z",
   "operation": "collection",
   "total": 590,
   "by_source": {
     "jobsac_uk": 159,
-    "academictransfer": 119,
-    "jobbnorge": 113,
+    "academictransfer": 118,
+    "jobbnorge": 114,
     "ethz": 44,
     "varbi-lu": 42,
     "varbi-kth": 38,
@@ -22,43 +22,14 @@
   "by_country": {
     "GB": 159,
     "SE": 142,
-    "NL": 119,
-    "NO": 113,
+    "NL": 118,
+    "NO": 114,
     "CH": 44,
     "DE": 11,
     "BE": 1,
     "ES": 1
   },
   "history": [
-    {
-      "ts": "2026-11-14T06:44:01Z",
-      "total": 539,
-      "by_source": {
-        "jobsac_uk": 196,
-        "academictransfer": 120,
-        "jobbnorge": 105,
-        "ethz": 44,
-        "academics": 13,
-        "varbi-uu": 13,
-        "varbi-kth": 12,
-        "varbi-lu": 11,
-        "liu": 9,
-        "aalto": 6,
-        "umu": 6,
-        "varbi-miun": 2,
-        "varbi-su": 2
-      },
-      "by_country": {
-        "GB": 196,
-        "NL": 120,
-        "NO": 105,
-        "SE": 55,
-        "CH": 44,
-        "DE": 10,
-        "FI": 6,
-        "AT": 3
-      }
-    },
     {
       "ts": "2026-11-14T18:19:59Z",
       "total": 543,
@@ -1674,6 +1645,36 @@
         "SE": 142,
         "NL": 119,
         "NO": 113,
+        "CH": 44,
+        "DE": 11,
+        "BE": 1,
+        "ES": 1
+      }
+    },
+    {
+      "ts": "2026-12-18T05:38:33Z",
+      "total": 590,
+      "by_source": {
+        "jobsac_uk": 159,
+        "academictransfer": 118,
+        "jobbnorge": 114,
+        "ethz": 44,
+        "varbi-lu": 42,
+        "varbi-kth": 38,
+        "varbi-uu": 29,
+        "varbi-su": 15,
+        "academics": 11,
+        "liu": 9,
+        "umu": 6,
+        "euraxess": 2,
+        "varbi-kau": 2,
+        "varbi-miun": 1
+      },
+      "by_country": {
+        "GB": 159,
+        "SE": 142,
+        "NL": 118,
+        "NO": 114,
         "CH": 44,
         "DE": 11,
         "BE": 1,
