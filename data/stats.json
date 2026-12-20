@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-20T05:19:21Z",
-  "data_updated_at": "2026-12-20T05:19:21Z",
+  "updated_at": "2026-12-20T12:38:40Z",
+  "data_updated_at": "2026-12-20T12:38:40Z",
   "operation": "collection",
-  "total": 606,
+  "total": 609,
   "by_source": {
     "jobsac_uk": 160,
     "jobbnorge": 125,
-    "academictransfer": 117,
+    "academictransfer": 118,
     "ethz": 47,
     "varbi-lu": 42,
     "varbi-kth": 38,
@@ -16,45 +16,18 @@
     "liu": 8,
     "umu": 6,
     "varbi-kau": 3,
+    "euraxess": 2,
     "varbi-miun": 2
   },
   "by_country": {
     "GB": 160,
-    "SE": 145,
+    "SE": 146,
     "NO": 125,
-    "NL": 117,
+    "NL": 119,
     "CH": 47,
     "DE": 12
   },
   "history": [
-    {
-      "ts": "2026-11-17T08:08:14Z",
-      "total": 527,
-      "by_source": {
-        "jobsac_uk": 197,
-        "academictransfer": 120,
-        "jobbnorge": 98,
-        "ethz": 42,
-        "academics": 12,
-        "varbi-kth": 12,
-        "varbi-uu": 12,
-        "varbi-lu": 11,
-        "liu": 10,
-        "umu": 6,
-        "euraxess": 3,
-        "varbi-miun": 2,
-        "varbi-su": 2
-      },
-      "by_country": {
-        "GB": 197,
-        "NL": 123,
-        "NO": 98,
-        "SE": 55,
-        "CH": 42,
-        "DE": 10,
-        "AT": 2
-      }
-    },
     {
       "ts": "2026-11-17T21:06:23Z",
       "total": 533,
@@ -1659,6 +1632,34 @@
         "SE": 145,
         "NO": 125,
         "NL": 117,
+        "CH": 47,
+        "DE": 12
+      }
+    },
+    {
+      "ts": "2026-12-20T12:38:40Z",
+      "total": 609,
+      "by_source": {
+        "jobsac_uk": 160,
+        "jobbnorge": 125,
+        "academictransfer": 118,
+        "ethz": 47,
+        "varbi-lu": 42,
+        "varbi-kth": 38,
+        "varbi-uu": 31,
+        "varbi-su": 15,
+        "academics": 12,
+        "liu": 8,
+        "umu": 6,
+        "varbi-kau": 3,
+        "euraxess": 2,
+        "varbi-miun": 2
+      },
+      "by_country": {
+        "GB": 160,
+        "SE": 146,
+        "NO": 125,
+        "NL": 119,
         "CH": 47,
         "DE": 12
       }
