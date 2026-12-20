@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T12:38:40Z",
-  "data_updated_at": "2026-12-20T12:38:40Z",
+  "updated_at": "2026-12-20T21:48:32Z",
+  "data_updated_at": "2026-12-20T21:48:32Z",
   "operation": "collection",
   "total": 609,
   "by_source": {
@@ -28,35 +28,6 @@
     "DE": 12
   },
   "history": [
-    {
-      "ts": "2026-11-17T21:06:23Z",
-      "total": 533,
-      "by_source": {
-        "jobsac_uk": 198,
-        "academictransfer": 120,
-        "jobbnorge": 103,
-        "ethz": 42,
-        "varbi-uu": 14,
-        "academics": 12,
-        "varbi-kth": 12,
-        "varbi-lu": 11,
-        "liu": 10,
-        "umu": 6,
-        "varbi-miun": 2,
-        "varbi-su": 2,
-        "euraxess": 1
-      },
-      "by_country": {
-        "GB": 198,
-        "NL": 120,
-        "NO": 103,
-        "SE": 57,
-        "CH": 42,
-        "DE": 10,
-        "AT": 2,
-        "ES": 1
-      }
-    },
     {
       "ts": "2026-11-18T07:44:32Z",
       "total": 528,
@@ -1638,6 +1609,34 @@
     },
     {
       "ts": "2026-12-20T12:38:40Z",
+      "total": 609,
+      "by_source": {
+        "jobsac_uk": 160,
+        "jobbnorge": 125,
+        "academictransfer": 118,
+        "ethz": 47,
+        "varbi-lu": 42,
+        "varbi-kth": 38,
+        "varbi-uu": 31,
+        "varbi-su": 15,
+        "academics": 12,
+        "liu": 8,
+        "umu": 6,
+        "varbi-kau": 3,
+        "euraxess": 2,
+        "varbi-miun": 2
+      },
+      "by_country": {
+        "GB": 160,
+        "SE": 146,
+        "NO": 125,
+        "NL": 119,
+        "CH": 47,
+        "DE": 12
+      }
+    },
+    {
+      "ts": "2026-12-20T21:48:32Z",
       "total": 609,
       "by_source": {
         "jobsac_uk": 160,
