@@ -1,60 +1,33 @@
 {
-  "updated_at": "2026-12-20T21:48:32Z",
-  "data_updated_at": "2026-12-20T21:48:32Z",
+  "updated_at": "2026-12-21T05:55:42Z",
+  "data_updated_at": "2026-12-21T05:55:42Z",
   "operation": "collection",
-  "total": 609,
+  "total": 588,
   "by_source": {
     "jobsac_uk": 160,
-    "jobbnorge": 125,
+    "jobbnorge": 124,
     "academictransfer": 118,
     "ethz": 47,
-    "varbi-lu": 42,
     "varbi-kth": 38,
     "varbi-uu": 31,
+    "varbi-lu": 23,
     "varbi-su": 15,
     "academics": 12,
     "liu": 8,
-    "umu": 6,
+    "umu": 5,
     "varbi-kau": 3,
     "euraxess": 2,
     "varbi-miun": 2
   },
   "by_country": {
     "GB": 160,
-    "SE": 146,
-    "NO": 125,
+    "SE": 126,
+    "NO": 124,
     "NL": 119,
     "CH": 47,
     "DE": 12
   },
   "history": [
-    {
-      "ts": "2026-11-18T07:44:32Z",
-      "total": 528,
-      "by_source": {
-        "jobsac_uk": 198,
-        "academictransfer": 120,
-        "jobbnorge": 97,
-        "ethz": 41,
-        "varbi-uu": 14,
-        "varbi-kth": 12,
-        "academics": 11,
-        "liu": 11,
-        "varbi-lu": 11,
-        "umu": 6,
-        "euraxess": 5,
-        "varbi-miun": 2
-      },
-      "by_country": {
-        "GB": 198,
-        "NL": 122,
-        "NO": 97,
-        "SE": 59,
-        "CH": 41,
-        "DE": 9,
-        "AT": 2
-      }
-    },
     {
       "ts": "2026-11-18T20:44:10Z",
       "total": 530,
@@ -1658,6 +1631,34 @@
         "GB": 160,
         "SE": 146,
         "NO": 125,
+        "NL": 119,
+        "CH": 47,
+        "DE": 12
+      }
+    },
+    {
+      "ts": "2026-12-21T05:55:42Z",
+      "total": 588,
+      "by_source": {
+        "jobsac_uk": 160,
+        "jobbnorge": 124,
+        "academictransfer": 118,
+        "ethz": 47,
+        "varbi-kth": 38,
+        "varbi-uu": 31,
+        "varbi-lu": 23,
+        "varbi-su": 15,
+        "academics": 12,
+        "liu": 8,
+        "umu": 5,
+        "varbi-kau": 3,
+        "euraxess": 2,
+        "varbi-miun": 2
+      },
+      "by_country": {
+        "GB": 160,
+        "SE": 126,
+        "NO": 124,
         "NL": 119,
         "CH": 47,
         "DE": 12
