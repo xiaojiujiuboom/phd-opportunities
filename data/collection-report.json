@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-12-22T14:22:32Z",
+  "attempted_at": "2026-12-22T23:20:21Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 9,
-      "seconds": 1.7,
+      "seconds": 1.8,
       "details": {},
       "warnings": []
     },
@@ -15,9 +15,14 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 1.2,
+      "seconds": 1.0,
       "details": {},
       "warnings": []
+    },
+    {
+      "source": "aalto",
+      "result": "failed",
+      "error": "429 Client Error: Too Many Requests for url: https://aalto.wd3.myworkdayjobs.com/wday/cxs/aalto/aalto/jobs"
     },
     {
       "source": "umu",
@@ -29,19 +34,14 @@
       "warnings": []
     },
     {
-      "source": "aalto",
-      "result": "failed",
-      "error": "429 Client Error: Too Many Requests for url: https://aalto.wd3.myworkdayjobs.com/wday/cxs/aalto/aalto/jobs"
-    },
-    {
       "source": "euraxess",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 16.9,
+      "seconds": 17.5,
       "details": {
-        "attempted": 0,
-        "with_description": 0,
+        "attempted": 1,
+        "with_description": 1,
         "unavailable": 0
       },
       "warnings": [
@@ -53,7 +53,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 16,
-      "seconds": 9.3,
+      "seconds": 9.2,
       "details": {
         "attempted": 13,
         "with_description": 13,
@@ -66,7 +66,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 134,
-      "seconds": 68.4,
+      "seconds": 66.2,
       "details": {},
       "warnings": []
     },
@@ -75,7 +75,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 3.6,
+      "seconds": 3.5,
       "details": {
         "attempted": 0,
         "with_description": 0,
@@ -84,11 +84,20 @@
       "warnings": []
     },
     {
+      "source": "academictransfer",
+      "mode": "list_and_details",
+      "result": "records_returned",
+      "raw_count": 119,
+      "seconds": 67.1,
+      "details": {},
+      "warnings": []
+    },
+    {
       "source": "varbi",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 116,
-      "seconds": 88.6,
+      "raw_count": 115,
+      "seconds": 84.3,
       "details": {},
       "warnings": []
     },
@@ -97,16 +106,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 48,
-      "seconds": 31.6,
-      "details": {},
-      "warnings": []
-    },
-    {
-      "source": "academictransfer",
-      "mode": "list_and_details",
-      "result": "records_returned",
-      "raw_count": 120,
-      "seconds": 104.7,
+      "seconds": 31.7,
       "details": {},
       "warnings": []
     },
@@ -114,8 +114,8 @@
       "source": "jobsac_uk",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 199,
-      "seconds": 234.4,
+      "raw_count": 200,
+      "seconds": 227.9,
       "details": {
         "attempted": 181,
         "with_description": 179,
