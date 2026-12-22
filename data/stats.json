@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-21T15:47:29Z",
-  "data_updated_at": "2026-12-21T15:47:29Z",
+  "updated_at": "2026-12-22T00:50:56Z",
+  "data_updated_at": "2026-12-22T00:50:56Z",
   "operation": "collection",
   "total": 613,
   "by_source": {
-    "jobsac_uk": 171,
-    "jobbnorge": 129,
+    "jobsac_uk": 173,
+    "jobbnorge": 130,
     "academictransfer": 119,
     "ethz": 48,
-    "varbi-kth": 38,
+    "varbi-kth": 37,
     "varbi-uu": 32,
-    "varbi-lu": 24,
+    "varbi-lu": 22,
     "varbi-su": 15,
     "academics": 13,
     "liu": 9,
@@ -20,43 +20,15 @@
     "varbi-miun": 2
   },
   "by_country": {
-    "GB": 171,
-    "NO": 132,
-    "SE": 129,
+    "GB": 173,
+    "NO": 133,
+    "SE": 126,
     "NL": 119,
     "CH": 48,
     "DE": 13,
     "CZ": 1
   },
   "history": [
-    {
-      "ts": "2026-11-19T07:40:43Z",
-      "total": 527,
-      "by_source": {
-        "jobsac_uk": 197,
-        "academictransfer": 118,
-        "jobbnorge": 99,
-        "ethz": 42,
-        "varbi-uu": 14,
-        "academics": 13,
-        "varbi-kth": 12,
-        "varbi-lu": 12,
-        "liu": 11,
-        "umu": 6,
-        "varbi-miun": 2,
-        "euraxess": 1
-      },
-      "by_country": {
-        "GB": 197,
-        "NL": 118,
-        "NO": 99,
-        "SE": 57,
-        "CH": 42,
-        "DE": 11,
-        "AT": 2,
-        "PT": 1
-      }
-    },
     {
       "ts": "2026-11-19T20:49:50Z",
       "total": 536,
@@ -1660,6 +1632,35 @@
         "GB": 171,
         "NO": 132,
         "SE": 129,
+        "NL": 119,
+        "CH": 48,
+        "DE": 13,
+        "CZ": 1
+      }
+    },
+    {
+      "ts": "2026-12-22T00:50:56Z",
+      "total": 613,
+      "by_source": {
+        "jobsac_uk": 173,
+        "jobbnorge": 130,
+        "academictransfer": 119,
+        "ethz": 48,
+        "varbi-kth": 37,
+        "varbi-uu": 32,
+        "varbi-lu": 22,
+        "varbi-su": 15,
+        "academics": 13,
+        "liu": 9,
+        "varbi-kau": 5,
+        "euraxess": 4,
+        "umu": 4,
+        "varbi-miun": 2
+      },
+      "by_country": {
+        "GB": 173,
+        "NO": 133,
+        "SE": 126,
         "NL": 119,
         "CH": 48,
         "DE": 13,

@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-12-21T15:47:29Z",
+  "attempted_at": "2026-12-22T00:50:56Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 9,
-      "seconds": 1.4,
+      "seconds": 2.1,
       "details": {},
       "warnings": []
     },
@@ -15,7 +15,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 0.9,
+      "seconds": 1.2,
       "details": {},
       "warnings": []
     },
@@ -29,7 +29,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 5,
-      "seconds": 3.2,
+      "seconds": 3.9,
       "details": {},
       "warnings": []
     },
@@ -38,7 +38,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 19.6,
+      "seconds": 19.9,
       "details": {
         "attempted": 4,
         "with_description": 4,
@@ -53,7 +53,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 15,
-      "seconds": 8.3,
+      "seconds": 10.8,
       "details": {
         "attempted": 13,
         "with_description": 13,
@@ -65,8 +65,8 @@
       "source": "jobbnorge",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 130,
-      "seconds": 60.6,
+      "raw_count": 131,
+      "seconds": 70.3,
       "details": {},
       "warnings": []
     },
@@ -75,7 +75,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 3.0,
+      "seconds": 4.5,
       "details": {
         "attempted": 0,
         "with_description": 0,
@@ -88,7 +88,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 120,
-      "seconds": 76.3,
+      "seconds": 71.1,
       "details": {},
       "warnings": []
     },
@@ -96,8 +96,8 @@
       "source": "varbi",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 116,
-      "seconds": 86.3,
+      "raw_count": 113,
+      "seconds": 87.2,
       "details": {},
       "warnings": []
     },
@@ -106,7 +106,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 48,
-      "seconds": 30.8,
+      "seconds": 34.0,
       "details": {},
       "warnings": []
     },
@@ -115,10 +115,10 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 200,
-      "seconds": 208.5,
+      "seconds": 244.0,
       "details": {
-        "attempted": 171,
-        "with_description": 169,
+        "attempted": 173,
+        "with_description": 171,
         "unavailable": 2
       },
       "warnings": []
