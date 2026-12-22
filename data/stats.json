@@ -1,60 +1,32 @@
 {
-  "updated_at": "2026-12-22T00:50:56Z",
-  "data_updated_at": "2026-12-22T00:50:56Z",
+  "updated_at": "2026-12-22T14:22:32Z",
+  "data_updated_at": "2026-12-22T14:22:32Z",
   "operation": "collection",
-  "total": 613,
+  "total": 623,
   "by_source": {
-    "jobsac_uk": 173,
-    "jobbnorge": 130,
+    "jobsac_uk": 181,
+    "jobbnorge": 133,
     "academictransfer": 119,
     "ethz": 48,
     "varbi-kth": 37,
-    "varbi-uu": 32,
+    "varbi-uu": 34,
     "varbi-lu": 22,
     "varbi-su": 15,
     "academics": 13,
     "liu": 9,
-    "varbi-kau": 5,
-    "euraxess": 4,
+    "varbi-kau": 6,
     "umu": 4,
     "varbi-miun": 2
   },
   "by_country": {
-    "GB": 173,
+    "GB": 181,
     "NO": 133,
-    "SE": 126,
+    "SE": 129,
     "NL": 119,
     "CH": 48,
-    "DE": 13,
-    "CZ": 1
+    "DE": 13
   },
   "history": [
-    {
-      "ts": "2026-11-19T20:49:50Z",
-      "total": 536,
-      "by_source": {
-        "jobsac_uk": 197,
-        "academictransfer": 120,
-        "jobbnorge": 107,
-        "ethz": 42,
-        "varbi-uu": 14,
-        "academics": 13,
-        "varbi-kth": 12,
-        "varbi-lu": 12,
-        "liu": 11,
-        "umu": 6,
-        "varbi-miun": 2
-      },
-      "by_country": {
-        "GB": 197,
-        "NL": 120,
-        "NO": 107,
-        "SE": 57,
-        "CH": 42,
-        "DE": 11,
-        "AT": 2
-      }
-    },
     {
       "ts": "2026-11-20T07:31:06Z",
       "total": 546,
@@ -1666,7 +1638,37 @@
         "DE": 13,
         "CZ": 1
       }
+    },
+    {
+      "ts": "2026-12-22T14:22:32Z",
+      "total": 623,
+      "by_source": {
+        "jobsac_uk": 181,
+        "jobbnorge": 133,
+        "academictransfer": 119,
+        "ethz": 48,
+        "varbi-kth": 37,
+        "varbi-uu": 34,
+        "varbi-lu": 22,
+        "varbi-su": 15,
+        "academics": 13,
+        "liu": 9,
+        "varbi-kau": 6,
+        "umu": 4,
+        "varbi-miun": 2
+      },
+      "by_country": {
+        "GB": 181,
+        "NO": 133,
+        "SE": 129,
+        "NL": 119,
+        "CH": 48,
+        "DE": 13
+      }
     }
   ],
-  "alerts": []
+  "alerts": [
+    "source 'euraxess' returned 0 jobs (was 4 last run)",
+    "source 'euraxess' missing entirely from this run"
+  ]
 }
