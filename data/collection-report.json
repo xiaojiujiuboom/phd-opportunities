@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-12-22T23:20:21Z",
+  "attempted_at": "2026-12-23T06:17:33Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 9,
-      "seconds": 1.8,
+      "seconds": 1.9,
       "details": {},
       "warnings": []
     },
@@ -29,7 +29,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 5,
-      "seconds": 3.2,
+      "seconds": 4.1,
       "details": {},
       "warnings": []
     },
@@ -38,10 +38,10 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 17.5,
+      "seconds": 19.4,
       "details": {
-        "attempted": 1,
-        "with_description": 1,
+        "attempted": 3,
+        "with_description": 3,
         "unavailable": 0
       },
       "warnings": [
@@ -53,7 +53,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 16,
-      "seconds": 9.2,
+      "seconds": 9.5,
       "details": {
         "attempted": 13,
         "with_description": 13,
@@ -66,7 +66,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 134,
-      "seconds": 66.2,
+      "seconds": 64.7,
       "details": {},
       "warnings": []
     },
@@ -75,7 +75,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 3.5,
+      "seconds": 3.8,
       "details": {
         "attempted": 0,
         "with_description": 0,
@@ -87,8 +87,8 @@
       "source": "academictransfer",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 119,
-      "seconds": 67.1,
+      "raw_count": 120,
+      "seconds": 69.7,
       "details": {},
       "warnings": []
     },
@@ -97,7 +97,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 115,
-      "seconds": 84.3,
+      "seconds": 83.4,
       "details": {},
       "warnings": []
     },
@@ -105,8 +105,8 @@
       "source": "ethz",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 48,
-      "seconds": 31.7,
+      "raw_count": 46,
+      "seconds": 31.3,
       "details": {},
       "warnings": []
     },
@@ -115,7 +115,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 200,
-      "seconds": 227.9,
+      "seconds": 238.3,
       "details": {
         "attempted": 181,
         "with_description": 179,
