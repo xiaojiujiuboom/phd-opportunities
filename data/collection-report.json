@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-12-25T06:26:59Z",
+  "attempted_at": "2026-12-25T14:10:10Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 9,
-      "seconds": 1.3,
+      "seconds": 1.5,
       "details": {},
       "warnings": []
     },
@@ -20,25 +20,25 @@
       "warnings": []
     },
     {
-      "source": "aalto",
-      "result": "failed",
-      "error": "429 Client Error: Too Many Requests for url: https://aalto.wd3.myworkdayjobs.com/wday/cxs/aalto/aalto/jobs"
-    },
-    {
       "source": "umu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 5,
-      "seconds": 3.5,
+      "seconds": 2.7,
       "details": {},
       "warnings": []
+    },
+    {
+      "source": "aalto",
+      "result": "failed",
+      "error": "429 Client Error: Too Many Requests for url: https://aalto.wd3.myworkdayjobs.com/wday/cxs/aalto/aalto/jobs"
     },
     {
       "source": "euraxess",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 19.0,
+      "seconds": 18.4,
       "details": {
         "attempted": 4,
         "with_description": 4,
@@ -53,7 +53,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 18,
-      "seconds": 9.9,
+      "seconds": 9.6,
       "details": {
         "attempted": 15,
         "with_description": 15,
@@ -62,33 +62,16 @@
       "warnings": []
     },
     {
+      "source": "academictransfer",
+      "result": "failed",
+      "error": "HTTPSConnectionPool(host='www.academictransfer.com', port=443): Max retries exceeded with url: /sitemap-vacancies.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.academictransfer.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    },
+    {
       "source": "jobbnorge",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 135,
-      "seconds": 61.4,
-      "details": {},
-      "warnings": []
-    },
-    {
-      "source": "phdgermany",
-      "mode": "list_and_details",
-      "result": "empty_or_adapter_error",
-      "raw_count": 0,
-      "seconds": 3.0,
-      "details": {
-        "attempted": 0,
-        "with_description": 0,
-        "unavailable": 0
-      },
-      "warnings": []
-    },
-    {
-      "source": "academictransfer",
-      "mode": "list_and_details",
-      "result": "records_returned",
-      "raw_count": 120,
-      "seconds": 70.0,
+      "seconds": 63.6,
       "details": {},
       "warnings": []
     },
@@ -97,7 +80,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 105,
-      "seconds": 74.5,
+      "seconds": 72.8,
       "details": {},
       "warnings": []
     },
@@ -106,7 +89,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 46,
-      "seconds": 29.8,
+      "seconds": 29.3,
       "details": {},
       "warnings": []
     },
@@ -115,11 +98,24 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 200,
-      "seconds": 222.9,
+      "seconds": 216.0,
       "details": {
         "attempted": 184,
         "with_description": 181,
         "unavailable": 3
+      },
+      "warnings": []
+    },
+    {
+      "source": "phdgermany",
+      "mode": "list_and_details",
+      "result": "empty_or_adapter_error",
+      "raw_count": 0,
+      "seconds": 240.2,
+      "details": {
+        "attempted": 0,
+        "with_description": 0,
+        "unavailable": 0
       },
       "warnings": []
     }
