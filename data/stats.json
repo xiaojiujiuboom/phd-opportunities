@@ -1,15 +1,16 @@
 {
-  "updated_at": "2026-12-25T14:10:10Z",
-  "data_updated_at": "2026-12-25T14:10:10Z",
+  "updated_at": "2026-12-25T23:07:26Z",
+  "data_updated_at": "2026-12-25T23:07:26Z",
   "operation": "collection",
-  "total": 501,
+  "total": 619,
   "by_source": {
     "jobsac_uk": 184,
     "jobbnorge": 134,
+    "academictransfer": 119,
     "ethz": 46,
     "varbi-uu": 32,
     "varbi-kth": 30,
-    "varbi-lu": 20,
+    "varbi-lu": 19,
     "academics": 15,
     "varbi-su": 15,
     "liu": 9,
@@ -21,37 +22,12 @@
   "by_country": {
     "GB": 184,
     "NO": 134,
-    "SE": 118,
+    "NL": 123,
+    "SE": 117,
     "CH": 46,
-    "DE": 15,
-    "NL": 4
+    "DE": 15
   },
   "history": [
-    {
-      "ts": "2026-11-24T22:34:53Z",
-      "total": 339,
-      "by_source": {
-        "academictransfer": 119,
-        "jobbnorge": 97,
-        "ethz": 43,
-        "varbi-lu": 24,
-        "varbi-uu": 15,
-        "liu": 14,
-        "varbi-kth": 12,
-        "academics": 9,
-        "umu": 4,
-        "euraxess": 1,
-        "varbi-miun": 1
-      },
-      "by_country": {
-        "NL": 119,
-        "NO": 98,
-        "SE": 70,
-        "CH": 43,
-        "DE": 8,
-        "AT": 1
-      }
-    },
     {
       "ts": "2026-11-25T08:48:32Z",
       "total": 335,
@@ -1682,10 +1658,35 @@
         "DE": 15,
         "NL": 4
       }
+    },
+    {
+      "ts": "2026-12-25T23:07:26Z",
+      "total": 619,
+      "by_source": {
+        "jobsac_uk": 184,
+        "jobbnorge": 134,
+        "academictransfer": 119,
+        "ethz": 46,
+        "varbi-uu": 32,
+        "varbi-kth": 30,
+        "varbi-lu": 19,
+        "academics": 15,
+        "varbi-su": 15,
+        "liu": 9,
+        "varbi-kau": 6,
+        "euraxess": 4,
+        "umu": 4,
+        "varbi-miun": 2
+      },
+      "by_country": {
+        "GB": 184,
+        "NO": 134,
+        "NL": 123,
+        "SE": 117,
+        "CH": 46,
+        "DE": 15
+      }
     }
   ],
-  "alerts": [
-    "source 'academictransfer' returned 0 jobs (was 119 last run)",
-    "source 'academictransfer' missing entirely from this run"
-  ]
+  "alerts": []
 }

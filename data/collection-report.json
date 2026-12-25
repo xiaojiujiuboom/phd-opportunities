@@ -1,12 +1,12 @@
 {
-  "attempted_at": "2026-12-25T14:10:10Z",
+  "attempted_at": "2026-12-25T23:07:26Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 9,
-      "seconds": 1.5,
+      "seconds": 2.1,
       "details": {},
       "warnings": []
     },
@@ -24,7 +24,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 5,
-      "seconds": 2.7,
+      "seconds": 3.7,
       "details": {},
       "warnings": []
     },
@@ -38,7 +38,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 18.4,
+      "seconds": 19.9,
       "details": {
         "attempted": 4,
         "with_description": 4,
@@ -53,7 +53,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 18,
-      "seconds": 9.6,
+      "seconds": 12.1,
       "details": {
         "attempted": 15,
         "with_description": 15,
@@ -62,25 +62,42 @@
       "warnings": []
     },
     {
-      "source": "academictransfer",
-      "result": "failed",
-      "error": "HTTPSConnectionPool(host='www.academictransfer.com', port=443): Max retries exceeded with url: /sitemap-vacancies.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.academictransfer.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    {
       "source": "jobbnorge",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 135,
-      "seconds": 63.6,
+      "seconds": 72.5,
       "details": {},
+      "warnings": []
+    },
+    {
+      "source": "phdgermany",
+      "mode": "list_and_details",
+      "result": "empty_or_adapter_error",
+      "raw_count": 0,
+      "seconds": 4.5,
+      "details": {
+        "attempted": 0,
+        "with_description": 0,
+        "unavailable": 0
+      },
       "warnings": []
     },
     {
       "source": "varbi",
       "mode": "list_and_details",
       "result": "records_returned",
-      "raw_count": 105,
-      "seconds": 72.8,
+      "raw_count": 104,
+      "seconds": 80.7,
+      "details": {},
+      "warnings": []
+    },
+    {
+      "source": "academictransfer",
+      "mode": "list_and_details",
+      "result": "records_returned",
+      "raw_count": 120,
+      "seconds": 81.9,
       "details": {},
       "warnings": []
     },
@@ -89,7 +106,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 46,
-      "seconds": 29.3,
+      "seconds": 32.0,
       "details": {},
       "warnings": []
     },
@@ -98,24 +115,11 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 200,
-      "seconds": 216.0,
+      "seconds": 264.0,
       "details": {
         "attempted": 184,
         "with_description": 181,
         "unavailable": 3
-      },
-      "warnings": []
-    },
-    {
-      "source": "phdgermany",
-      "mode": "list_and_details",
-      "result": "empty_or_adapter_error",
-      "raw_count": 0,
-      "seconds": 240.2,
-      "details": {
-        "attempted": 0,
-        "with_description": 0,
-        "unavailable": 0
       },
       "warnings": []
     }
