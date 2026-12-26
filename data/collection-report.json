@@ -1,21 +1,12 @@
 {
-  "attempted_at": "2026-12-26T06:14:41Z",
+  "attempted_at": "2026-12-26T13:28:34Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 9,
-      "seconds": 1.9,
-      "details": {},
-      "warnings": []
-    },
-    {
-      "source": "umu",
-      "mode": "list_and_details",
-      "result": "records_returned",
-      "raw_count": 5,
-      "seconds": 3.6,
+      "seconds": 1.4,
       "details": {},
       "warnings": []
     },
@@ -24,7 +15,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 1.9,
+      "seconds": 0.8,
       "details": {},
       "warnings": []
     },
@@ -34,11 +25,20 @@
       "error": "429 Client Error: Too Many Requests for url: https://aalto.wd3.myworkdayjobs.com/wday/cxs/aalto/aalto/jobs"
     },
     {
+      "source": "umu",
+      "mode": "list_and_details",
+      "result": "records_returned",
+      "raw_count": 5,
+      "seconds": 2.6,
+      "details": {},
+      "warnings": []
+    },
+    {
       "source": "euraxess",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 19.9,
+      "seconds": 18.6,
       "details": {
         "attempted": 4,
         "with_description": 4,
@@ -53,7 +53,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 18,
-      "seconds": 12.3,
+      "seconds": 10.1,
       "details": {
         "attempted": 15,
         "with_description": 15,
@@ -66,7 +66,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 135,
-      "seconds": 68.7,
+      "seconds": 60.6,
       "details": {},
       "warnings": []
     },
@@ -75,7 +75,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 4.6,
+      "seconds": 3.0,
       "details": {
         "attempted": 0,
         "with_description": 0,
@@ -88,7 +88,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 104,
-      "seconds": 81.2,
+      "seconds": 73.1,
       "details": {},
       "warnings": []
     },
@@ -97,7 +97,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 120,
-      "seconds": 85.2,
+      "seconds": 79.8,
       "details": {},
       "warnings": []
     },
@@ -106,7 +106,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 46,
-      "seconds": 31.7,
+      "seconds": 29.3,
       "details": {},
       "warnings": []
     },
@@ -115,7 +115,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 200,
-      "seconds": 260.1,
+      "seconds": 221.4,
       "details": {
         "attempted": 184,
         "with_description": 181,
