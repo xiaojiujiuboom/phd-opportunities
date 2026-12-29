@@ -1,59 +1,33 @@
 {
-  "updated_at": "2026-12-28T22:44:47Z",
-  "data_updated_at": "2026-12-28T22:44:47Z",
+  "updated_at": "2026-12-29T07:25:43Z",
+  "data_updated_at": "2026-12-29T07:25:43Z",
   "operation": "collection",
-  "total": 619,
+  "total": 613,
   "by_source": {
     "jobsac_uk": 184,
-    "jobbnorge": 135,
+    "jobbnorge": 134,
     "academictransfer": 119,
     "ethz": 46,
     "varbi-uu": 32,
-    "varbi-kth": 30,
-    "varbi-lu": 19,
+    "varbi-kth": 28,
+    "varbi-lu": 18,
     "varbi-su": 15,
     "academics": 14,
     "liu": 9,
     "varbi-kau": 6,
-    "euraxess": 4,
     "umu": 4,
+    "euraxess": 2,
     "varbi-miun": 2
   },
   "by_country": {
     "GB": 184,
-    "NO": 138,
+    "NO": 134,
     "NL": 119,
-    "SE": 117,
-    "CH": 46,
-    "DE": 14,
-    "PT": 1
+    "SE": 114,
+    "CH": 48,
+    "DE": 14
   },
   "history": [
-    {
-      "ts": "2026-11-29T07:40:45Z",
-      "total": 332,
-      "by_source": {
-        "academictransfer": 117,
-        "jobbnorge": 92,
-        "ethz": 43,
-        "varbi-lu": 25,
-        "liu": 15,
-        "varbi-uu": 14,
-        "academics": 11,
-        "umu": 6,
-        "varbi-kth": 5,
-        "euraxess": 3,
-        "varbi-miun": 1
-      },
-      "by_country": {
-        "NL": 120,
-        "NO": 92,
-        "SE": 66,
-        "CH": 43,
-        "DE": 10,
-        "AT": 1
-      }
-    },
     {
       "ts": "2026-11-29T20:41:12Z",
       "total": 331,
@@ -1712,7 +1686,37 @@
         "DE": 14,
         "PT": 1
       }
+    },
+    {
+      "ts": "2026-12-29T07:25:43Z",
+      "total": 613,
+      "by_source": {
+        "jobsac_uk": 184,
+        "jobbnorge": 134,
+        "academictransfer": 119,
+        "ethz": 46,
+        "varbi-uu": 32,
+        "varbi-kth": 28,
+        "varbi-lu": 18,
+        "varbi-su": 15,
+        "academics": 14,
+        "liu": 9,
+        "varbi-kau": 6,
+        "umu": 4,
+        "euraxess": 2,
+        "varbi-miun": 2
+      },
+      "by_country": {
+        "GB": 184,
+        "NO": 134,
+        "NL": 119,
+        "SE": 114,
+        "CH": 48,
+        "DE": 14
+      }
     }
   ],
-  "alerts": []
+  "alerts": [
+    "source 'euraxess' dropped from 4 to 2 (50%)"
+  ]
 }
