@@ -1,21 +1,12 @@
 {
-  "attempted_at": "2026-12-30T19:46:27Z",
+  "attempted_at": "2026-12-31T06:49:09Z",
   "sources": [
     {
       "source": "liu",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 9,
-      "seconds": 2.0,
-      "details": {},
-      "warnings": []
-    },
-    {
-      "source": "umu",
-      "mode": "list_and_details",
-      "result": "records_returned",
-      "raw_count": 4,
-      "seconds": 3.1,
+      "seconds": 1.7,
       "details": {},
       "warnings": []
     },
@@ -24,7 +15,16 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 1.2,
+      "seconds": 1.4,
+      "details": {},
+      "warnings": []
+    },
+    {
+      "source": "umu",
+      "mode": "list_and_details",
+      "result": "records_returned",
+      "raw_count": 4,
+      "seconds": 3.0,
       "details": {},
       "warnings": []
     },
@@ -38,7 +38,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 10,
-      "seconds": 19.5,
+      "seconds": 18.9,
       "details": {
         "attempted": 3,
         "with_description": 3,
@@ -53,7 +53,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 17,
-      "seconds": 13.6,
+      "seconds": 9.9,
       "details": {
         "attempted": 14,
         "with_description": 14,
@@ -66,7 +66,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 136,
-      "seconds": 71.2,
+      "seconds": 63.5,
       "details": {},
       "warnings": []
     },
@@ -75,7 +75,7 @@
       "mode": "list_and_details",
       "result": "empty_or_adapter_error",
       "raw_count": 0,
-      "seconds": 4.2,
+      "seconds": 3.9,
       "details": {
         "attempted": 0,
         "with_description": 0,
@@ -84,19 +84,19 @@
       "warnings": []
     },
     {
-      "source": "varbi",
-      "mode": "list_and_details",
-      "result": "records_returned",
-      "raw_count": 103,
-      "seconds": 81.4,
-      "details": {},
-      "warnings": []
-    },
-    {
       "source": "academictransfer",
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 120,
+      "seconds": 69.2,
+      "details": {},
+      "warnings": []
+    },
+    {
+      "source": "varbi",
+      "mode": "list_and_details",
+      "result": "records_returned",
+      "raw_count": 103,
       "seconds": 81.0,
       "details": {},
       "warnings": []
@@ -106,7 +106,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 46,
-      "seconds": 33.0,
+      "seconds": 31.0,
       "details": {},
       "warnings": []
     },
@@ -115,7 +115,7 @@
       "mode": "list_and_details",
       "result": "records_returned",
       "raw_count": 200,
-      "seconds": 265.4,
+      "seconds": 234.3,
       "details": {
         "attempted": 184,
         "with_description": 181,
